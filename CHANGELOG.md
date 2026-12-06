@@ -14,6 +14,19 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
   asset attached to a release has its SHA-256 in the notes. The 0.0.23
   and 0.0.24 notes omitted it; the 0.0.24 notes were corrected.
 
+### Changed
+
+- vscode-languageserver moves from 11.0.0 to 11.0.2. Development
+  tools: eslint 10.15.0 to 10.16.0 and fast-check 4.10.2 to 4.11.0.
+
+### Security
+
+- An npm override moves cross-spawn, reached at run time through
+  jspassgen's clipboard support (clipboardy, execa), from 7.0.6 to
+  7.1.2, past GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and
+  GHSA-w3gc-668g-rf8f. The glob and minimatch override floors rise to
+  14.0.6 and 11.0.9, matching jspassgen.
+
 ## [0.0.24] - 2026-11-21
 
 ### Added
