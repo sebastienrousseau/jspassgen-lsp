@@ -6,6 +6,15 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
+## [0.0.26] - Unreleased
+
+### Changed
+
+- The package version is 0.0.26, in lockstep with the jspassgen suite,
+  and the README demo is re-rendered for it. The run-time dependency
+  `@sebastienrousseau/jspassgen` stays pinned at 0.0.25 until the core
+  publishes 0.0.26.
+
 ## [0.0.25] - 2026-12-08
 
 ### Fixed
