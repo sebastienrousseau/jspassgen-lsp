@@ -33,7 +33,10 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
   jspassgen's clipboard support (clipboardy, execa), from 7.0.6 to
   7.1.2, past GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and
   GHSA-w3gc-668g-rf8f. The glob and minimatch override floors rise to
-  14.0.6 and 11.0.9, matching jspassgen.
+  14.0.6 and 11.0.10, matching jspassgen.
+- The minimatch override floor of 11.0.10 moves the development
+  package from 11.0.9 past GHSA-3924-r96c-gp9w (affected 11.0.6 to
+  11.0.9), so no affected version can resolve.
 
 ## [0.0.24] - 2026-11-21
 
