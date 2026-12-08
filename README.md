@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sebastienrousseau/jspassgen-lsp/main/.github/demo.gif" alt="node examples/handshake.js: the example starts the server on stdio, sends initialize and receives the server info jspassgen-lsp 0.0.26, then sends initialized, shutdown (result null) and exit, and the server exits with status 0" width="100%" />
+  <img src="https://cloudcdn.pro/jspassgen-lsp/v1/images/demo.gif" alt="node examples/handshake.js: the example starts the server on stdio, sends initialize and receives the server info jspassgen-lsp 0.0.26, then sends initialized, shutdown (result null) and exit, and the server exits with status 0" width="100%" />
 </p>
 
 ---
