@@ -18,6 +18,9 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
 - Requires `@sebastienrousseau/jspassgen` 0.0.25, pinned exactly, the
   suite's fourth lockstep release. The server does not call it yet.
+- The package version is 0.0.25. `SECURITY.md` and `SUPPORT.md` name
+  it as the supported release, with 0.0.24 superseded, and the
+  README's suite paragraph names 0.0.25.
 - vscode-languageserver moves from 11.0.0 to 11.0.2. Development
   tools: eslint 10.15.0 to 10.16.0, fast-check 4.10.2 to 4.11.0,
   globals 17.14.0 to 17.15.0 and eslint-plugin-sonarjs 4.2.2 to 4.2.3.
