@@ -37,7 +37,7 @@
     "versions": "node scripts/verify-versions.js"
   },
   "dependencies": {
-    "@sebastienrousseau/jspassgen": "0.0.24",
+    "@sebastienrousseau/jspassgen": "0.0.25",
     "vscode-languageserver": "11.0.2"
   },
   "devDependencies": {
