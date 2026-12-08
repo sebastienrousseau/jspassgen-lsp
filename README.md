@@ -80,8 +80,8 @@ npm ci
 node bin/jspassgen-lsp.js    # the server, on stdio
 ```
 
-The run-time dependencies are `vscode-languageserver` 11.0.0 and
-`@sebastienrousseau/jspassgen` 0.0.24, both pinned to exact versions.
+The run-time dependencies are `vscode-languageserver` 11.0.2 and
+`@sebastienrousseau/jspassgen` 0.0.25, both pinned to exact versions.
 The server does not call jspassgen yet.
 
 ---
@@ -145,7 +145,7 @@ conformance kit as its generators land.
 | [`jspassgen-sdk-cpp`](https://github.com/sebastienrousseau/jspassgen-sdk-cpp) | Native C++17 port on the OS CSPRNG | C++ programs |
 | [`jspassgen.github.io`](https://github.com/sebastienrousseau/jspassgen.github.io) | Source of [jspassgen.com](https://jspassgen.com) | Evaluating the suite |
 
-Every member ships at 0.0.24, the suite's third lockstep release: the
+Every member ships at 0.0.25, the suite's fourth lockstep release: the
 core, CLI, MCP and LSP servers on npm, the Python, Rust, Java and .NET
 SDKs on PyPI, crates.io, Maven Central and NuGet, and the C++ SDK and
 the site as GitHub releases. The table gives each member's purpose, and

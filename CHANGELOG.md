@@ -14,6 +14,35 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
   asset attached to a release has its SHA-256 in the notes. The 0.0.23
   and 0.0.24 notes omitted it; the 0.0.24 notes were corrected.
 
+### Changed
+
+- Requires `@sebastienrousseau/jspassgen` 0.0.25, pinned exactly, the
+  suite's fourth lockstep release. The server does not call it yet.
+- The package version is 0.0.25. `SECURITY.md` and `SUPPORT.md` name
+  it as the supported release, with 0.0.24 superseded, and the
+  README's suite paragraph names 0.0.25.
+- vscode-languageserver moves from 11.0.0 to 11.0.2. Development
+  tools: eslint 10.15.0 to 10.16.0, fast-check 4.10.2 to 4.11.0,
+  globals 17.14.0 to 17.15.0 and eslint-plugin-sonarjs 4.2.2 to 4.2.3.
+  The sonarjs update brings in one new development package, aria-query
+  5.3.2, approved by the maintainer and recorded in
+  `docs/DEPENDENCIES.md`. prettier stays at 3.10.1 until 3.10.2 clears
+  the 7-day npm cooldown.
+- Workflow actions, still pinned to commit SHAs: actions/setup-node
+  7.1.0 to 7.2.0, github/codeql-action 4.39.3 to 4.39.5 and
+  ossf/scorecard-action 2.5.0 to 2.6.0.
+
+### Security
+
+- An npm override moves cross-spawn, reached at run time through
+  jspassgen's clipboard support (clipboardy, execa), from 7.0.6 to
+  7.1.2, past GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and
+  GHSA-w3gc-668g-rf8f. The glob and minimatch override floors rise to
+  14.0.6 and 11.0.10, matching jspassgen.
+- The minimatch override floor of 11.0.10 moves the development
+  package from 11.0.9 past GHSA-3924-r96c-gp9w (affected 11.0.6 to
+  11.0.9), so no affected version can resolve.
+
 ## [0.0.24] - 2026-11-21
 
 ### Added
