@@ -14,6 +14,11 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
   and the README demo is re-rendered for it. The run-time dependency
   `@sebastienrousseau/jspassgen` stays pinned at 0.0.25 until the core
   publishes 0.0.26.
+- The development toolchain in `mise.toml` is pinned to Node.js 24.23.0
+  instead of "24". Its bundled npm 11.21.3 honours `min-release-age`,
+  the 7-day age gate on installs; "24" resolved locally to Node.js
+  24.14.0, whose npm 11.9.0 ignores it. CI still tests Node.js 22
+  and 24.
 
 ## [0.0.25] - 2026-12-08
 
