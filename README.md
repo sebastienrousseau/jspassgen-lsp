@@ -246,6 +246,9 @@ locked in `package-lock.json`, installed with `npm ci`, and audited with
 `npm audit` on every push and pull request. Workflow actions are pinned
 to commit SHAs, and CodeQL and OpenSSF Scorecard run on the repository.
 
+The project holds the
+[OpenSSF Best Practices passing badge](https://www.bestpractices.dev/projects/17852).
+
 Report vulnerabilities according to [`SECURITY.md`](SECURITY.md).
 
 ---

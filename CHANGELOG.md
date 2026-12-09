@@ -8,6 +8,12 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
 ## [0.0.26] - Unreleased
 
+### Added
+
+- The README's Security section links the project's [OpenSSF Best
+  Practices entry](https://www.bestpractices.dev/projects/17852), which
+  reached the passing level on 2026-12-09.
+
 ### Changed
 
 - The package version is 0.0.26, in lockstep with the jspassgen suite,
