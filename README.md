@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sebastienrousseau/jspassgen/main/.github/assets/logo.svg" alt="jspassgen logo" width="128" />
+  <img src="https://cloudcdn.pro/jspassgen/v1/logos/jspassgen.svg" alt="jspassgen logo" width="128" />
 </p>
 
 <h1 align="center">jspassgen-lsp</h1>
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://cloudcdn.pro/jspassgen-lsp/v1/images/demo.gif" alt="node examples/handshake.js: the example starts the server on stdio, sends initialize and receives the server info jspassgen-lsp 0.0.26, then sends initialized, shutdown (result null) and exit, and the server exits with status 0" width="100%" />
+  <img src="https://cloudcdn.pro/jspassgen-lsp/v1/images/demo-0.0.26.gif" alt="node examples/handshake.js: the example starts the server on stdio, sends initialize and receives the server info jspassgen-lsp 0.0.26, then sends initialized, shutdown (result null) and exit, and the server exits with status 0" width="100%" />
 </p>
 
 ---
