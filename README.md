@@ -81,7 +81,8 @@ node bin/jspassgen-lsp.js    # the server, on stdio
 ```
 
 The run-time dependencies are `vscode-languageserver` 11.0.2 and
-`@sebastienrousseau/jspassgen` 0.0.25, both pinned to exact versions.
+`@sebastienrousseau/jspassgen` 0.0.26 (the latest core release published
+on npm), both pinned to exact versions.
 The server does not call jspassgen yet.
 
 ---
@@ -106,7 +107,7 @@ node examples/handshake.js
 
 ```text
 -> initialize
-<- result {"capabilities":{"textDocumentSync":0},"serverInfo":{"name":"jspassgen-lsp","version":"0.0.26"}}
+<- result {"capabilities":{"textDocumentSync":0},"serverInfo":{"name":"jspassgen-lsp","version":"0.0.27"}}
 -> initialized
 -> shutdown
 <- result null
@@ -145,11 +146,13 @@ conformance kit as its generators land.
 | [`jspassgen-sdk-cpp`](https://github.com/sebastienrousseau/jspassgen-sdk-cpp) | Native C++17 port on the OS CSPRNG | C++ programs |
 | [`jspassgen.github.io`](https://github.com/sebastienrousseau/jspassgen.github.io) | Source of [jspassgen.com](https://jspassgen.com) | Evaluating the suite |
 
-Every member ships at 0.0.26, the suite's fifth lockstep release: the
-core, CLI, MCP and LSP servers on npm, the Python, Rust, Java and .NET
-SDKs on PyPI, crates.io, Maven Central and NuGet, and the C++ SDK and
-the site as GitHub releases. The table gives each member's purpose, and
-each README's Capabilities at a glance says what works today.
+Every member has published lockstep releases from 0.0.22 through 0.0.25
+across npm (core, CLI, MCP and LSP servers), PyPI, crates.io, Maven
+Central, NuGet, GitHub Releases (C++ SDK), and jspassgen.com; the four
+JavaScript packages are published at 0.0.26 on npm and GitHub Releases
+while the five native SDKs and jspassgen.com remain at 0.0.25, and 0.0.27
+prepares the next lockstep iteration. The table gives each member's
+purpose, and each README's Capabilities at a glance says what works today.
 
 ---
 
