@@ -81,7 +81,7 @@ node bin/jspassgen-lsp.js    # the server, on stdio
 ```
 
 The run-time dependencies are `vscode-languageserver` 11.0.2 and
-`@sebastienrousseau/jspassgen` 0.0.25 (the latest core release published
+`@sebastienrousseau/jspassgen` 0.0.26 (the latest core release published
 on npm), both pinned to exact versions.
 The server does not call jspassgen yet.
 
@@ -148,10 +148,11 @@ conformance kit as its generators land.
 
 Every member has published lockstep releases from 0.0.22 through 0.0.25
 across npm (core, CLI, MCP and LSP servers), PyPI, crates.io, Maven
-Central, NuGet, GitHub Releases (C++ SDK), and jspassgen.com; 0.0.26
-awaits GitHub `npm` environment deployment approval, and 0.0.27 prepares
-the next lockstep iteration. The table gives each member's purpose, and
-each README's Capabilities at a glance says what works today.
+Central, NuGet, GitHub Releases (C++ SDK), and jspassgen.com; the four
+JavaScript packages are published at 0.0.26 on npm and GitHub Releases
+while the five native SDKs and jspassgen.com remain at 0.0.25, and 0.0.27
+prepares the next lockstep iteration. The table gives each member's
+purpose, and each README's Capabilities at a glance says what works today.
 
 ---
 
