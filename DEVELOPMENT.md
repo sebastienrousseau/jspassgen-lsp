@@ -17,8 +17,10 @@ The package is plain ESM JavaScript on Node.js, with no build step.
 | Path | What it holds |
 | :--- | :--- |
 | `bin/jspassgen-lsp.js` | The executable: a `vscode-languageserver` connection on stdin and stdout |
+| `src/cli.js` | `--help` and `--version` |
 | `src/server.js` | The server's handlers and its name and version, independent of the transport |
 | `test/` | Mocha tests; `test/support/lsp-process.js` spawns the server and speaks framed JSON-RPC to it |
+| `man/jspassgen-lsp.1` | The manual page, written by hand; `test/man.test.js` compares it with `--help` |
 | `examples/` | Runnable examples; the tests run every one |
 | `scripts/` | `verify-versions.js` (version restatements), `readme-check.sh` (README template) |
 
@@ -29,6 +31,7 @@ The package is plain ESM JavaScript on Node.js, with no build step.
 | `ci.yml` lint | Version restatements, ESLint with the complexity ceilings, Prettier, `npm audit` | `make install versions lint format-check audit` |
 | `ci.yml` test (Node.js 22 and 24) | The tests at 100% coverage | `make test` |
 | `ci.yml` package | The files `npm pack` would publish | `npm pack --dry-run` |
+| `ci.yml` man | npm installs the manual page, and man-db shows it without a warning | `make man` |
 | `codeql.yml` | CodeQL for JavaScript and for the workflows | (GitHub only) |
 | `docs-lint.yml` | markdownlint, the README template, codespell, REUSE, links | `scripts/readme-check.sh` and the tools named in the workflow |
 | `dco.yml` | `Signed-off-by:` on every commit | `git log --format=%B` |

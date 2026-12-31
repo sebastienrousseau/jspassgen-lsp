@@ -1,0 +1,57 @@
+.\" SPDX-License-Identifier: Apache-2.0 OR MIT
+.\"
+.\" Written by hand. test/man.test.js compares the options here with what
+.\" --help prints, and the version with package.json.
+.TH JSPASSGEN\-LSP 1 2026-12-31 "jspassgen-lsp 0.0.28" "User Commands"
+.SH NAME
+jspassgen\-lsp \- language server for weak literal secrets
+.SH SYNOPSIS
+.B jspassgen\-lsp
+.RI [ options ]
+.SH DESCRIPTION
+.B jspassgen\-lsp
+is a language server that an editor starts.
+It speaks the language server protocol over the standard input and output, and
+waits for the editor to speak first.
+Run by hand in a terminal, it seems to do nothing.
+.PP
+This version completes the handshake of the protocol and names itself, and does
+no more: it does not report weak secrets yet.
+.PP
+The server makes no network call, reads no configuration file and writes no
+file.
+Editors may add arguments of their own, such as
+.BR \-\-stdio .
+The server does not refuse them, and always uses the standard input and output.
+.SH OPTIONS
+.TP
+.BR \-V ", " \-\-version
+Print the version and end.
+.TP
+.BR \-h ", " \-\-help
+Print a short help text and end.
+.SH EXIT STATUS
+.TP
+.B 0
+The editor ended the session with a shutdown request and an exit notification,
+the standard input was closed, or the help or the version was printed.
+.TP
+.B 1
+The editor sent the exit notification without a shutdown request before it.
+.SH EXAMPLES
+Print the version, for example to see that an editor can find the server:
+.PP
+.RS 4
+.EX
+jspassgen\-lsp \-\-version
+.EE
+.RE
+.SH REPORTING BUGS
+Report bugs at
+.IR https://github.com/sebastienrousseau/jspassgen\-lsp/issues .
+.PP
+Report a security problem as SECURITY.md in the same repository says, not in a
+public issue.
+.SH SEE ALSO
+.BR jspassgen (1),
+.BR jspassgen\-mcp (1)
