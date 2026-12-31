@@ -107,7 +107,7 @@ node examples/handshake.js
 
 ```text
 -> initialize
-<- result {"capabilities":{"textDocumentSync":0},"serverInfo":{"name":"jspassgen-lsp","version":"0.0.27"}}
+<- result {"capabilities":{"textDocumentSync":0},"serverInfo":{"name":"jspassgen-lsp","version":"0.0.28"}}
 -> initialized
 -> shutdown
 <- result null
@@ -150,7 +150,7 @@ Every member has published lockstep releases from 0.0.22 through 0.0.25
 across npm (core, CLI, MCP and LSP servers), PyPI, crates.io, Maven
 Central, NuGet, GitHub Releases (C++ SDK), and jspassgen.com; the four
 JavaScript packages are published at 0.0.26 on npm and GitHub Releases
-while the five native SDKs and jspassgen.com remain at 0.0.25, and 0.0.27
+while the five native SDKs and jspassgen.com remain at 0.0.25, and 0.0.28
 prepares the next lockstep iteration. The table gives each member's
 purpose, and each README's Capabilities at a glance says what works today.
 
@@ -199,6 +199,8 @@ measured on real configuration files.
 
 None yet. The server reads no settings, no workspace configuration and
 no environment variables. Rule settings arrive with the diagnostics.
+`jspassgen-lsp --help` lists the two options, `--help` and `--version`,
+and `man jspassgen-lsp` shows the manual page after a global install.
 
 ---
 

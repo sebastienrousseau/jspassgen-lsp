@@ -81,14 +81,28 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24"
-      - name: npm pack ships the executable, the source and the licences only
+      - name: npm pack ships the executable, the source, the manual page and the licences only
         run: |
           npm pack --dry-run --json > "$RUNNER_TEMP/pack.json"
           node -e '
             const [pack] = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"));
             const files = pack.files.map((f) => f.path).sort();
             console.log(files.join("\n"));
-            const allowed = /^(bin\/|src\/|LICENSE-(APACHE|MIT)$|README\.md$|package\.json$)/;
+            const allowed = /^(bin\/|man\/|src\/|LICENSE-(APACHE|MIT)$|README\.md$|package\.json$)/;
             const extra = files.filter((f) => !allowed.test(f));
             if (extra.length) { console.error("unexpected:", extra); process.exit(1); }
           ' "$RUNNER_TEMP/pack.json"
+
+  man:
+    name: Manual page
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+      - name: npm installs the page, and man shows it without a warning
+        run: make man

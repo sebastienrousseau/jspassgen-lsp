@@ -40,6 +40,9 @@ leaving the machine. Read [CONTRIBUTING.md](CONTRIBUTING.md) and
   with zero findings. No blanket suppressions; an advised transitive
   dependency is constrained in `overrides` so no affected version
   resolves.
+- **The manual page.** `man/jspassgen-lsp.1` is written by hand and
+  names the version; a new option goes into it and into `src/cli.js` in
+  the same commit, or `test/man.test.js` fails. `make man` installs it.
 - **Commits.** Conventional, header at most 50 characters, body wrapped
   at 72. Every commit carries the maintainer's `Signed-off-by:` from
   `git commit -s`, and only that one: an agent never adds a sign-off of

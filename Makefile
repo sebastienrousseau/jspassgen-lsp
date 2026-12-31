@@ -7,7 +7,7 @@
 
 NPM ?= npm
 
-.PHONY: check install versions lint format format-check test audit demo clean
+.PHONY: check install versions lint format format-check test audit man demo clean
 
 check: install versions lint format-check test audit
 
@@ -31,6 +31,11 @@ test:
 
 audit:
 	$(NPM) audit
+
+# Install the packed package into an empty folder and show its manual
+# page; it needs the npm registry and man-db.
+man:
+	./scripts/man-check.sh
 
 # Render .github/demo.gif with vhs (it needs vhs, ttyd and ffmpeg).
 demo:

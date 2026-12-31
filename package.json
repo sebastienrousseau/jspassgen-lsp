@@ -1,6 +1,6 @@
 {
   "name": "@sebastienrousseau/jspassgen-lsp",
-  "version": "0.0.27",
+  "version": "0.0.28",
   "description": "Language server for the jspassgen suite: completes the LSP handshake today; flagging weak literal secrets in configuration and .env files is planned.",
   "author": "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>",
   "license": "Apache-2.0 OR MIT",
@@ -23,8 +23,12 @@
     ".": "./src/server.js",
     "./package.json": "./package.json"
   },
+  "man": [
+    "man/jspassgen-lsp.1"
+  ],
   "files": [
     "bin/",
+    "man/",
     "src/",
     "LICENSE-APACHE",
     "LICENSE-MIT"
@@ -46,7 +50,7 @@
     "chai": "6.3.0",
     "eslint": "10.17.0",
     "eslint-plugin-sonarjs": "4.2.3",
-    "fast-check": "4.11.0",
+    "fast-check": "5.0.1",
     "globals": "17.15.0",
     "mocha": "12.0.3",
     "prettier": "3.10.3"
@@ -54,7 +58,7 @@
   "overrides": {
     "cross-spawn": "^7.1.2",
     "glob": "^14.0.6",
-    "minimatch": "^11.0.10"
+    "minimatch": "^11.0.31"
   },
   "mocha": {
     "spec": [
