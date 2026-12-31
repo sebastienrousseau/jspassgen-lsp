@@ -12,7 +12,7 @@
 
 import { PassThrough } from "node:stream";
 import { expect } from "chai";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import {
   createConnection,
   StreamMessageReader,
